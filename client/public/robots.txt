@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shubhamlabade2026.github.io/Annapurna-Greens/sitemap.xml
